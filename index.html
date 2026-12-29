@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211823">
+<title>DISEN INTERAKTIF — Dua Garis Mila</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game">
+  <div class="viewport" id="viewport">
+    <div class="canvas" id="canvas" aria-label="Visual novel">
+      <div id="art" class="art"></div>
+      <div id="hotspots" class="hotspots"></div>
+      <div id="overlay" class="overlay" hidden>
+        <div id="overlayArt" class="overlay-art"></div>
+        <button id="closeOverlay" class="overlay-close" aria-label="Tutup petunjuk">×</button>
+      </div>
+    </div>
+  </div>
+  <section id="reader" class="reader" aria-label="Teks dan pilihan"></section>
+  <nav id="tools" class="tools" aria-label="Kontrol permainan" hidden>
+    <button id="auto" aria-pressed="false">AUTO OFF</button>
+    <button id="history">HISTORY</button>
+    <button id="save">SAVE</button>
+    <button id="load">LOAD</button>
+    <button id="restart">RESTART</button>
+    <span id="status" role="status" aria-live="polite"></span>
+  </nav>
+</main>
+<dialog id="log">
+  <header><h2>Riwayat dialog</h2><button id="closeLog">Tutup</button></header>
+  <div id="logItems"></div>
+</dialog>
+<dialog id="settings">
+  <header><h2>Kontrol permainan</h2><button id="closeSettings">Tutup</button></header>
+  <div class="settings-actions">
+    <button id="settingsAuto" aria-pressed="false">AUTO OFF</button><button data-command="history">HISTORY</button>
+    <button data-command="save">SAVE</button><button data-command="load">LOAD</button>
+    <button data-command="restart">RESTART</button>
+  </div>
+  <p id="settingsStatus" role="status"></p>
+</dialog>
+
+<script src="scripts/navigation.js" defer></script>
+<script src="scripts/state.js" defer></script>
+<script src="scripts/storage.js" defer></script>
+<script src="scripts/view.js" defer></script>
+<script src="game.js" defer></script>
+</body>
+</html>

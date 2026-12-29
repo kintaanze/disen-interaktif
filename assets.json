@@ -1,0 +1,857 @@
+[
+  {
+    "id": "asset1",
+    "path": "assets/Background/Background_hutan malam.PNG",
+    "name": "Background_hutan malam.PNG"
+  },
+  {
+    "id": "asset2",
+    "path": "assets/Background/Background_hutan.PNG",
+    "name": "Background_hutan.PNG"
+  },
+  {
+    "id": "asset3",
+    "path": "assets/Background/Background_karaoke.PNG",
+    "name": "Background_karaoke.PNG"
+  },
+  {
+    "id": "asset4",
+    "path": "assets/Background/Background_rumah.PNG",
+    "name": "Background_rumah.PNG"
+  },
+  {
+    "id": "asset5",
+    "path": "assets/Background/background_kelas.png",
+    "name": "background_kelas.png"
+  },
+  {
+    "id": "asset6",
+    "path": "assets/Background/background_sekolah.png",
+    "name": "background_sekolah.png"
+  },
+  {
+    "id": "asset7",
+    "path": "assets/Background/kamar mila malem.png",
+    "name": "kamar mila malem.png"
+  },
+  {
+    "id": "asset8",
+    "path": "assets/Background/kamar mila siang.png",
+    "name": "kamar mila siang.png"
+  },
+  {
+    "id": "asset9",
+    "path": "assets/Background/lorong sekolah.png",
+    "name": "lorong sekolah.png"
+  },
+  {
+    "id": "asset10",
+    "path": "assets/Background/taman malem.png",
+    "name": "taman malem.png"
+  },
+  {
+    "id": "asset11",
+    "path": "assets/Background/taman pagi.png",
+    "name": "taman pagi.png"
+  },
+  {
+    "id": "asset12",
+    "path": "assets/Background/taman sore.png",
+    "name": "taman sore.png"
+  },
+  {
+    "id": "asset13",
+    "path": "assets/Dummy .png",
+    "name": "Dummy .png"
+  },
+  {
+    "id": "asset14",
+    "path": "assets/Fix Cover.png",
+    "name": "Fix Cover.png"
+  },
+  {
+    "id": "asset15",
+    "path": "assets/Karakter/Mama/Mama-marah.png",
+    "name": "Mama-marah.png"
+  },
+  {
+    "id": "asset16",
+    "path": "assets/Karakter/Mama/Mama-normal.png",
+    "name": "Mama-normal.png"
+  },
+  {
+    "id": "asset17",
+    "path": "assets/Karakter/Mila/IMG_6978.PNG",
+    "name": "IMG_6978.PNG"
+  },
+  {
+    "id": "asset18",
+    "path": "assets/Karakter/Mila/IMG_7168.PNG",
+    "name": "IMG_7168.PNG"
+  },
+  {
+    "id": "asset19",
+    "path": "assets/Karakter/Mila/IMG_7170.PNG",
+    "name": "IMG_7170.PNG"
+  },
+  {
+    "id": "asset20",
+    "path": "assets/Karakter/Mila/IMG_7171.PNG",
+    "name": "IMG_7171.PNG"
+  },
+  {
+    "id": "asset21",
+    "path": "assets/Karakter/Mila/IMG_7173.PNG",
+    "name": "IMG_7173.PNG"
+  },
+  {
+    "id": "asset22",
+    "path": "assets/Karakter/Mila/IMG_7174.PNG",
+    "name": "IMG_7174.PNG"
+  },
+  {
+    "id": "asset23",
+    "path": "assets/Karakter/Mila/IMG_7432.PNG",
+    "name": "IMG_7432.PNG"
+  },
+  {
+    "id": "asset24",
+    "path": "assets/Karakter/Mila/IMG_7433.PNG",
+    "name": "IMG_7433.PNG"
+  },
+  {
+    "id": "asset25",
+    "path": "assets/Karakter/Mila/IMG_7434.PNG",
+    "name": "IMG_7434.PNG"
+  },
+  {
+    "id": "asset26",
+    "path": "assets/Karakter/Mila/IMG_7441.PNG",
+    "name": "IMG_7441.PNG"
+  },
+  {
+    "id": "asset27",
+    "path": "assets/Karakter/Mila/Mila-Hamil.png",
+    "name": "Mila-Hamil.png"
+  },
+  {
+    "id": "asset28",
+    "path": "assets/Karakter/Mila/Mila-Killer.png",
+    "name": "Mila-Killer.png"
+  },
+  {
+    "id": "asset29",
+    "path": "assets/Karakter/Mila/Mila-Normal.png",
+    "name": "Mila-Normal.png"
+  },
+  {
+    "id": "asset30",
+    "path": "assets/Karakter/Mila/Mila-Party.png",
+    "name": "Mila-Party.png"
+  },
+  {
+    "id": "asset31",
+    "path": "assets/Karakter/Mila/Mila-berpikir.png",
+    "name": "Mila-berpikir.png"
+  },
+  {
+    "id": "asset32",
+    "path": "assets/Karakter/Mila/Mila-senang.png",
+    "name": "Mila-senang.png"
+  },
+  {
+    "id": "asset33",
+    "path": "assets/Karakter/Putri/IMG_7435.PNG",
+    "name": "IMG_7435.PNG"
+  },
+  {
+    "id": "asset34",
+    "path": "assets/Karakter/Putri/IMG_7436.PNG",
+    "name": "IMG_7436.PNG"
+  },
+  {
+    "id": "asset35",
+    "path": "assets/Karakter/Putri/IMG_7437.PNG",
+    "name": "IMG_7437.PNG"
+  },
+  {
+    "id": "asset36",
+    "path": "assets/Karakter/Putri/IMG_7438.PNG",
+    "name": "IMG_7438.PNG"
+  },
+  {
+    "id": "asset37",
+    "path": "assets/Karakter/Putri/IMG_7439.PNG",
+    "name": "IMG_7439.PNG"
+  },
+  {
+    "id": "asset38",
+    "path": "assets/Karakter/Putri/IMG_7440.PNG",
+    "name": "IMG_7440.PNG"
+  },
+  {
+    "id": "asset39",
+    "path": "assets/Karakter/Putri/Putri-normal.png",
+    "name": "Putri-normal.png"
+  },
+  {
+    "id": "asset40",
+    "path": "assets/Karakter/Putri/Putri-senang.png",
+    "name": "Putri-senang.png"
+  },
+  {
+    "id": "asset41",
+    "path": "assets/Karakter/bapak/bapak marah.png",
+    "name": "bapak marah.png"
+  },
+  {
+    "id": "asset42",
+    "path": "assets/Karakter/bapak/bapak normal.png",
+    "name": "bapak normal.png"
+  },
+  {
+    "id": "asset43",
+    "path": "assets/Karakter/neneng/Baju Nakal/mabok.png",
+    "name": "mabok.png"
+  },
+  {
+    "id": "asset44",
+    "path": "assets/Karakter/neneng/Baju Nakal/n seneng.png",
+    "name": "n seneng.png"
+  },
+  {
+    "id": "asset45",
+    "path": "assets/Karakter/neneng/Baju Nakal/normal.png",
+    "name": "normal.png"
+  },
+  {
+    "id": "asset46",
+    "path": "assets/Karakter/neneng/Baju Nakal/rokok.png",
+    "name": "rokok.png"
+  },
+  {
+    "id": "asset47",
+    "path": "assets/Karakter/neneng/Baju SMA/mabok.png",
+    "name": "mabok.png"
+  },
+  {
+    "id": "asset48",
+    "path": "assets/Karakter/neneng/Baju SMA/normal.png",
+    "name": "normal.png"
+  },
+  {
+    "id": "asset49",
+    "path": "assets/Karakter/neneng/Baju SMA/rokok.png",
+    "name": "rokok.png"
+  },
+  {
+    "id": "asset50",
+    "path": "assets/Karakter/neneng/Baju SMA/senang.png",
+    "name": "senang.png"
+  },
+  {
+    "id": "asset51",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date blush.png",
+    "name": "date blush.png"
+  },
+  {
+    "id": "asset52",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date cabul.png",
+    "name": "date cabul.png"
+  },
+  {
+    "id": "asset53",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date marah.png",
+    "name": "date marah.png"
+  },
+  {
+    "id": "asset54",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date normal.png",
+    "name": "date normal.png"
+  },
+  {
+    "id": "asset55",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date senyum.png",
+    "name": "date senyum.png"
+  },
+  {
+    "id": "asset56",
+    "path": "assets/Karakter/rafli/Baju Daily_date/date takut.png",
+    "name": "date takut.png"
+  },
+  {
+    "id": "asset57",
+    "path": "assets/Karakter/rafli/Baju SMA/sma blush.png",
+    "name": "sma blush.png"
+  },
+  {
+    "id": "asset58",
+    "path": "assets/Karakter/rafli/Baju SMA/sma cabul.png",
+    "name": "sma cabul.png"
+  },
+  {
+    "id": "asset59",
+    "path": "assets/Karakter/rafli/Baju SMA/sma marah.png",
+    "name": "sma marah.png"
+  },
+  {
+    "id": "asset60",
+    "path": "assets/Karakter/rafli/Baju SMA/sma normal.png",
+    "name": "sma normal.png"
+  },
+  {
+    "id": "asset61",
+    "path": "assets/Karakter/rafli/Baju SMA/sma takut.png",
+    "name": "sma takut.png"
+  },
+  {
+    "id": "asset62",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang blush.png",
+    "name": "kutang blush.png"
+  },
+  {
+    "id": "asset63",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang cabul.png",
+    "name": "kutang cabul.png"
+  },
+  {
+    "id": "asset64",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang marah.png",
+    "name": "kutang marah.png"
+  },
+  {
+    "id": "asset65",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang normal.png",
+    "name": "kutang normal.png"
+  },
+  {
+    "id": "asset66",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang senyum.png",
+    "name": "kutang senyum.png"
+  },
+  {
+    "id": "asset67",
+    "path": "assets/Karakter/rafli/Baju kutang/kutang takut.png",
+    "name": "kutang takut.png"
+  },
+  {
+    "id": "asset68",
+    "path": "assets/Karakter/rafli/SMA darah/sma darah.png",
+    "name": "sma darah.png"
+  },
+  {
+    "id": "asset69",
+    "path": "assets/UI Asset/Button Example.png",
+    "name": "Button Example.png"
+  },
+  {
+    "id": "asset70",
+    "path": "assets/UI Asset/Button.png",
+    "name": "Button.png"
+  },
+  {
+    "id": "asset71",
+    "path": "assets/UI Asset/Dialogue Text.png",
+    "name": "Dialogue Text.png"
+  },
+  {
+    "id": "asset72",
+    "path": "assets/UI Asset/Narator Text.png",
+    "name": "Narator Text.png"
+  },
+  {
+    "id": "asset73",
+    "path": "assets/UI Asset/Small Button .png",
+    "name": "Small Button .png"
+  },
+  {
+    "id": "asset74",
+    "path": "assets/voice over/speaker5.m4a",
+    "name": "speaker5.m4a"
+  },
+  {
+    "id": "asset75",
+    "path": "assets/voice over/ule speaker 3.mp3",
+    "name": "ule speaker 3.mp3"
+  },
+  {
+    "id": "asset76",
+    "path": "assets/voice over/vo dene.mp4",
+    "name": "vo dene.mp4"
+  },
+  {
+    "id": "asset77",
+    "path": "assets/voice over/vo ule.mp4",
+    "name": "vo ule.mp4"
+  },
+  {
+    "id": "figma-78",
+    "path": "assets/figma/04297cf75d7f0f741d4942aa4a2044e7287a3b11.png",
+    "name": "04297cf75d7f0f741d4942aa4a2044e7287a3b11.png"
+  },
+  {
+    "id": "figma-79",
+    "path": "assets/figma/05dece42a25d0e92f1ecc07ea9676da47a441b8f.png",
+    "name": "05dece42a25d0e92f1ecc07ea9676da47a441b8f.png"
+  },
+  {
+    "id": "figma-80",
+    "path": "assets/figma/05ede35977b3fcee811ee42bb4ae0a2c4ce87a27.png",
+    "name": "05ede35977b3fcee811ee42bb4ae0a2c4ce87a27.png"
+  },
+  {
+    "id": "figma-81",
+    "path": "assets/figma/07e5f322c639cd6b552c59a40b89e0febdf5dfb1.png",
+    "name": "07e5f322c639cd6b552c59a40b89e0febdf5dfb1.png"
+  },
+  {
+    "id": "figma-82",
+    "path": "assets/figma/116848c0803efcc16eb9181daf9d25f0f2bca6ea.jpg",
+    "name": "116848c0803efcc16eb9181daf9d25f0f2bca6ea.jpg"
+  },
+  {
+    "id": "figma-83",
+    "path": "assets/figma/16aa5f688fbc220f8929051b640a25e3ad5f8c73.png",
+    "name": "16aa5f688fbc220f8929051b640a25e3ad5f8c73.png"
+  },
+  {
+    "id": "figma-84",
+    "path": "assets/figma/184f1fdb16b0d23de69f5b75463bae414a86738e.png",
+    "name": "184f1fdb16b0d23de69f5b75463bae414a86738e.png"
+  },
+  {
+    "id": "figma-85",
+    "path": "assets/figma/1c5e4c6e8d38ac22653b2bcad7cfbc7ba18c6d1d.png",
+    "name": "1c5e4c6e8d38ac22653b2bcad7cfbc7ba18c6d1d.png"
+  },
+  {
+    "id": "figma-86",
+    "path": "assets/figma/1c956ba5c53ef080b8c624989b85b3d756794f9d.png",
+    "name": "1c956ba5c53ef080b8c624989b85b3d756794f9d.png"
+  },
+  {
+    "id": "figma-87",
+    "path": "assets/figma/1c9fbf208e9990633ab0af281d6261a5ed427f25.png",
+    "name": "1c9fbf208e9990633ab0af281d6261a5ed427f25.png"
+  },
+  {
+    "id": "figma-88",
+    "path": "assets/figma/1d05dbb22a7a196059aa4f53828d4542b6ce3540.png",
+    "name": "1d05dbb22a7a196059aa4f53828d4542b6ce3540.png"
+  },
+  {
+    "id": "figma-89",
+    "path": "assets/figma/1d20adf5a40f1ad8e8aed67d059cf7ef3a6052ea.png",
+    "name": "1d20adf5a40f1ad8e8aed67d059cf7ef3a6052ea.png"
+  },
+  {
+    "id": "figma-90",
+    "path": "assets/figma/1df8452a9a1cbb4d63f98fc7cdff7ac8fd82b62e.png",
+    "name": "1df8452a9a1cbb4d63f98fc7cdff7ac8fd82b62e.png"
+  },
+  {
+    "id": "figma-91",
+    "path": "assets/figma/2795840147e6e93b6ddbafd37c046a2e41fcd0bc.png",
+    "name": "2795840147e6e93b6ddbafd37c046a2e41fcd0bc.png"
+  },
+  {
+    "id": "figma-92",
+    "path": "assets/figma/289761f7c777cd31520f39bf2cf1a82b9ba41f30.png",
+    "name": "289761f7c777cd31520f39bf2cf1a82b9ba41f30.png"
+  },
+  {
+    "id": "figma-93",
+    "path": "assets/figma/305caca4bb71780a6b86a7a076cdb5dca13c6f34.png",
+    "name": "305caca4bb71780a6b86a7a076cdb5dca13c6f34.png"
+  },
+  {
+    "id": "figma-94",
+    "path": "assets/figma/330010b0c417908fc0d81507e7998944b582b733.png",
+    "name": "330010b0c417908fc0d81507e7998944b582b733.png"
+  },
+  {
+    "id": "figma-95",
+    "path": "assets/figma/33fdb8a6cc22f237d255cec4d80b1c163991339f.png",
+    "name": "33fdb8a6cc22f237d255cec4d80b1c163991339f.png"
+  },
+  {
+    "id": "figma-96",
+    "path": "assets/figma/38a4dd279b2fb3b90e7ef2a3c6fab17cb0dc0166.png",
+    "name": "38a4dd279b2fb3b90e7ef2a3c6fab17cb0dc0166.png"
+  },
+  {
+    "id": "figma-97",
+    "path": "assets/figma/390397aab8a73dbedc65061a522cec9e5735c64f.png",
+    "name": "390397aab8a73dbedc65061a522cec9e5735c64f.png"
+  },
+  {
+    "id": "figma-98",
+    "path": "assets/figma/4719ce50cbf73b793c4b211e1436d4f3b8fd82b8.png",
+    "name": "4719ce50cbf73b793c4b211e1436d4f3b8fd82b8.png"
+  },
+  {
+    "id": "figma-99",
+    "path": "assets/figma/474fc66c72c7fbb0038b445e4ef580a583f398ff.png",
+    "name": "474fc66c72c7fbb0038b445e4ef580a583f398ff.png"
+  },
+  {
+    "id": "figma-100",
+    "path": "assets/figma/47bc3838bec18fc0aac1db9793c6df582ba5532c.png",
+    "name": "47bc3838bec18fc0aac1db9793c6df582ba5532c.png"
+  },
+  {
+    "id": "figma-101",
+    "path": "assets/figma/50e6ebf69125a16e58928356820d61cb63c0d489.png",
+    "name": "50e6ebf69125a16e58928356820d61cb63c0d489.png"
+  },
+  {
+    "id": "figma-102",
+    "path": "assets/figma/52bffeb855aab6fe497edc030f61a0cfbad17bcf.png",
+    "name": "52bffeb855aab6fe497edc030f61a0cfbad17bcf.png"
+  },
+  {
+    "id": "figma-103",
+    "path": "assets/figma/54b7c5e3764c25f6dfef597d311863cfdf5ee5fd.png",
+    "name": "54b7c5e3764c25f6dfef597d311863cfdf5ee5fd.png"
+  },
+  {
+    "id": "figma-104",
+    "path": "assets/figma/57ce00f7fcd7afa650fc64296de6ae80649c49c1.png",
+    "name": "57ce00f7fcd7afa650fc64296de6ae80649c49c1.png"
+  },
+  {
+    "id": "figma-105",
+    "path": "assets/figma/58dfde90247ee8eb4d6521d2ffbb62b3b32dd2b2.png",
+    "name": "58dfde90247ee8eb4d6521d2ffbb62b3b32dd2b2.png"
+  },
+  {
+    "id": "figma-106",
+    "path": "assets/figma/5b4f521fc32a059e67250f1ebe5629cdf20da496.png",
+    "name": "5b4f521fc32a059e67250f1ebe5629cdf20da496.png"
+  },
+  {
+    "id": "figma-107",
+    "path": "assets/figma/604e076e6bfba7e5fbd25634d44cf7571fa9e464.png",
+    "name": "604e076e6bfba7e5fbd25634d44cf7571fa9e464.png"
+  },
+  {
+    "id": "figma-108",
+    "path": "assets/figma/62a3bed737614865a95597b2b192ff714a280c13.png",
+    "name": "62a3bed737614865a95597b2b192ff714a280c13.png"
+  },
+  {
+    "id": "figma-109",
+    "path": "assets/figma/63f678a936c473df352ad54b1bfb01727edc2564.png",
+    "name": "63f678a936c473df352ad54b1bfb01727edc2564.png"
+  },
+  {
+    "id": "figma-110",
+    "path": "assets/figma/641c0217af848f584629ded35c924d6f51c4d381.png",
+    "name": "641c0217af848f584629ded35c924d6f51c4d381.png"
+  },
+  {
+    "id": "figma-111",
+    "path": "assets/figma/654fbbaab01e2bf8c0b8ca02f37db3749e4e0e3e.png",
+    "name": "654fbbaab01e2bf8c0b8ca02f37db3749e4e0e3e.png"
+  },
+  {
+    "id": "figma-112",
+    "path": "assets/figma/6602288ccbf406fd18142d2eecf48daa17df66e1.png",
+    "name": "6602288ccbf406fd18142d2eecf48daa17df66e1.png"
+  },
+  {
+    "id": "figma-113",
+    "path": "assets/figma/664bb956f30ab8fd68f8d1a2d4584785db3a9a9b.png",
+    "name": "664bb956f30ab8fd68f8d1a2d4584785db3a9a9b.png"
+  },
+  {
+    "id": "figma-114",
+    "path": "assets/figma/66a35e1ee5a8c2ba135071e42f937ed60f066b24.png",
+    "name": "66a35e1ee5a8c2ba135071e42f937ed60f066b24.png"
+  },
+  {
+    "id": "figma-115",
+    "path": "assets/figma/6813df1ea74ac9919304cec9b72a130bc9108d3f.png",
+    "name": "6813df1ea74ac9919304cec9b72a130bc9108d3f.png"
+  },
+  {
+    "id": "figma-116",
+    "path": "assets/figma/6837bdb87aca3ca2c36a05e047173034c61dc109.png",
+    "name": "6837bdb87aca3ca2c36a05e047173034c61dc109.png"
+  },
+  {
+    "id": "figma-117",
+    "path": "assets/figma/6aae0f18f5f0bbacf4517eedc3a79b257d05b2f9.png",
+    "name": "6aae0f18f5f0bbacf4517eedc3a79b257d05b2f9.png"
+  },
+  {
+    "id": "figma-118",
+    "path": "assets/figma/784429a50aa4cc475812a04c6ad279aac3c37e96.png",
+    "name": "784429a50aa4cc475812a04c6ad279aac3c37e96.png"
+  },
+  {
+    "id": "figma-119",
+    "path": "assets/figma/7a4c04a1f90825168b42253b3500febddb4b3c05.png",
+    "name": "7a4c04a1f90825168b42253b3500febddb4b3c05.png"
+  },
+  {
+    "id": "figma-120",
+    "path": "assets/figma/7d8c4226a794bae4f88c6bb682de6d2c69587046.png",
+    "name": "7d8c4226a794bae4f88c6bb682de6d2c69587046.png"
+  },
+  {
+    "id": "figma-121",
+    "path": "assets/figma/7e35ec544d06c0efe0909bf583ab3005565166af.png",
+    "name": "7e35ec544d06c0efe0909bf583ab3005565166af.png"
+  },
+  {
+    "id": "figma-122",
+    "path": "assets/figma/8013f9250b8ae61bc7f41f6655d9958e19f4b406.png",
+    "name": "8013f9250b8ae61bc7f41f6655d9958e19f4b406.png"
+  },
+  {
+    "id": "figma-123",
+    "path": "assets/figma/813f1c0c1130cb6bfa6fe923ae4539120c16e873.png",
+    "name": "813f1c0c1130cb6bfa6fe923ae4539120c16e873.png"
+  },
+  {
+    "id": "figma-124",
+    "path": "assets/figma/84920fa735493e7ed033432395f87df8063440fa.png",
+    "name": "84920fa735493e7ed033432395f87df8063440fa.png"
+  },
+  {
+    "id": "figma-125",
+    "path": "assets/figma/84b65578d6f05abbaa7a59c8c5fef29ef4d80cd6.jpg",
+    "name": "84b65578d6f05abbaa7a59c8c5fef29ef4d80cd6.jpg"
+  },
+  {
+    "id": "figma-126",
+    "path": "assets/figma/8c1ae349cb5a017fb573396d2ff26ebd76f3dbc0.png",
+    "name": "8c1ae349cb5a017fb573396d2ff26ebd76f3dbc0.png"
+  },
+  {
+    "id": "figma-127",
+    "path": "assets/figma/8c97a4fced23047f4e189cd214446f73a6b81ca6.png",
+    "name": "8c97a4fced23047f4e189cd214446f73a6b81ca6.png"
+  },
+  {
+    "id": "figma-128",
+    "path": "assets/figma/8dbcc810e5ee449edcbdb03b528af9e406c57c95.png",
+    "name": "8dbcc810e5ee449edcbdb03b528af9e406c57c95.png"
+  },
+  {
+    "id": "figma-129",
+    "path": "assets/figma/901c598abaa2446fbde327ad05538d3af938204d.png",
+    "name": "901c598abaa2446fbde327ad05538d3af938204d.png"
+  },
+  {
+    "id": "figma-130",
+    "path": "assets/figma/91ebf37f3da0630535c00b758896035c3d5e7fb4.png",
+    "name": "91ebf37f3da0630535c00b758896035c3d5e7fb4.png"
+  },
+  {
+    "id": "figma-131",
+    "path": "assets/figma/925bd92c32ad57384c50db6a022fa2d22470a730.jpg",
+    "name": "925bd92c32ad57384c50db6a022fa2d22470a730.jpg"
+  },
+  {
+    "id": "figma-132",
+    "path": "assets/figma/95524e70c62c9c21a4e06989720af08fbaa41cf4.png",
+    "name": "95524e70c62c9c21a4e06989720af08fbaa41cf4.png"
+  },
+  {
+    "id": "figma-133",
+    "path": "assets/figma/971b3b05fd1233d569c8c763ae716215334364bb.png",
+    "name": "971b3b05fd1233d569c8c763ae716215334364bb.png"
+  },
+  {
+    "id": "figma-134",
+    "path": "assets/figma/99cff15d5a7aae2abd68f40c8a7f29914d18faa0.png",
+    "name": "99cff15d5a7aae2abd68f40c8a7f29914d18faa0.png"
+  },
+  {
+    "id": "figma-135",
+    "path": "assets/figma/9e68ee7cf51aa49e1635a6da1bb8b24ce6b40651.png",
+    "name": "9e68ee7cf51aa49e1635a6da1bb8b24ce6b40651.png"
+  },
+  {
+    "id": "figma-136",
+    "path": "assets/figma/a2327a40045d06a1b42c76d5332b0adf23be8935.png",
+    "name": "a2327a40045d06a1b42c76d5332b0adf23be8935.png"
+  },
+  {
+    "id": "figma-137",
+    "path": "assets/figma/a32b6681358ac2d49bbda939590038f0468ba290.png",
+    "name": "a32b6681358ac2d49bbda939590038f0468ba290.png"
+  },
+  {
+    "id": "figma-138",
+    "path": "assets/figma/a3303903dfa442b1baaf94bf7a4ebe236f3c2539.png",
+    "name": "a3303903dfa442b1baaf94bf7a4ebe236f3c2539.png"
+  },
+  {
+    "id": "figma-139",
+    "path": "assets/figma/a3d5e3615c0876d0d84ef5d72e9a63c6200fd4d9.png",
+    "name": "a3d5e3615c0876d0d84ef5d72e9a63c6200fd4d9.png"
+  },
+  {
+    "id": "figma-140",
+    "path": "assets/figma/a4deef54443c79329ad0d4a9694d98b4bedb172e.jpg",
+    "name": "a4deef54443c79329ad0d4a9694d98b4bedb172e.jpg"
+  },
+  {
+    "id": "figma-141",
+    "path": "assets/figma/a593d8726ddfc15d93e82824dc69c613274d2cb5.jpg",
+    "name": "a593d8726ddfc15d93e82824dc69c613274d2cb5.jpg"
+  },
+  {
+    "id": "figma-142",
+    "path": "assets/figma/a5cbd108c5020b9e1c0fa7ab517ea2a07209cce1.png",
+    "name": "a5cbd108c5020b9e1c0fa7ab517ea2a07209cce1.png"
+  },
+  {
+    "id": "figma-143",
+    "path": "assets/figma/a74b5250d6bcc103d0f77e0b67aa651729253475.jpg",
+    "name": "a74b5250d6bcc103d0f77e0b67aa651729253475.jpg"
+  },
+  {
+    "id": "figma-144",
+    "path": "assets/figma/a80e1c3eba9670aeaae1b70f4a261d8cb26d70cf.png",
+    "name": "a80e1c3eba9670aeaae1b70f4a261d8cb26d70cf.png"
+  },
+  {
+    "id": "figma-145",
+    "path": "assets/figma/aa96c945bcc52bee11af621050326fb806776960.png",
+    "name": "aa96c945bcc52bee11af621050326fb806776960.png"
+  },
+  {
+    "id": "figma-146",
+    "path": "assets/figma/ae4f0450e0a11c5396ee0d8272275f5321d472aa.png",
+    "name": "ae4f0450e0a11c5396ee0d8272275f5321d472aa.png"
+  },
+  {
+    "id": "figma-147",
+    "path": "assets/figma/b82ff8615b337831ad687bcae785baf2f0fd8c02.png",
+    "name": "b82ff8615b337831ad687bcae785baf2f0fd8c02.png"
+  },
+  {
+    "id": "figma-148",
+    "path": "assets/figma/b95fa56d698520bd2a467459c71d0e731ba80ac1.png",
+    "name": "b95fa56d698520bd2a467459c71d0e731ba80ac1.png"
+  },
+  {
+    "id": "figma-149",
+    "path": "assets/figma/bf9f8f9e79c5cfd2f9ebbcc2a765fb44d2ff26b5.png",
+    "name": "bf9f8f9e79c5cfd2f9ebbcc2a765fb44d2ff26b5.png"
+  },
+  {
+    "id": "figma-150",
+    "path": "assets/figma/c62377d4ac9118b09ac26b85b3179aca9520c54c.png",
+    "name": "c62377d4ac9118b09ac26b85b3179aca9520c54c.png"
+  },
+  {
+    "id": "figma-151",
+    "path": "assets/figma/ca372b91b9a8709425fd8011f92947681cea57ca.png",
+    "name": "ca372b91b9a8709425fd8011f92947681cea57ca.png"
+  },
+  {
+    "id": "figma-152",
+    "path": "assets/figma/cd3ebffa3fb4984e7bb2b1f080e6a7e1a9ecaac5.png",
+    "name": "cd3ebffa3fb4984e7bb2b1f080e6a7e1a9ecaac5.png"
+  },
+  {
+    "id": "figma-153",
+    "path": "assets/figma/cdb681b6c2daf18bfa163e6c714a64b38b334ba6.png",
+    "name": "cdb681b6c2daf18bfa163e6c714a64b38b334ba6.png"
+  },
+  {
+    "id": "figma-154",
+    "path": "assets/figma/cdfaef033d0c197981b42e4812b5b0bc2e09051d.png",
+    "name": "cdfaef033d0c197981b42e4812b5b0bc2e09051d.png"
+  },
+  {
+    "id": "figma-155",
+    "path": "assets/figma/d18c2e933a81a41b55e44dc2cca5ad109e86e2ac.png",
+    "name": "d18c2e933a81a41b55e44dc2cca5ad109e86e2ac.png"
+  },
+  {
+    "id": "figma-156",
+    "path": "assets/figma/d1cb1c1fbe083c568f624418d7c842e4796c8577.png",
+    "name": "d1cb1c1fbe083c568f624418d7c842e4796c8577.png"
+  },
+  {
+    "id": "figma-157",
+    "path": "assets/figma/d1d08bf964dc67c16aa65f31e38ef6d76d048a5f.png",
+    "name": "d1d08bf964dc67c16aa65f31e38ef6d76d048a5f.png"
+  },
+  {
+    "id": "figma-158",
+    "path": "assets/figma/d2bda5d10be95e3539fd41eff4a7e128185b35c8.png",
+    "name": "d2bda5d10be95e3539fd41eff4a7e128185b35c8.png"
+  },
+  {
+    "id": "figma-159",
+    "path": "assets/figma/d3a0dc77a89d3e40fd05741abfd27f94796abb65.png",
+    "name": "d3a0dc77a89d3e40fd05741abfd27f94796abb65.png"
+  },
+  {
+    "id": "figma-160",
+    "path": "assets/figma/d5df37b4300ca1f75831a75371ba5abcd704a24e.png",
+    "name": "d5df37b4300ca1f75831a75371ba5abcd704a24e.png"
+  },
+  {
+    "id": "figma-161",
+    "path": "assets/figma/d7ed6ddd3faf35b8757f5da97c3e4212900e9ddf.jpg",
+    "name": "d7ed6ddd3faf35b8757f5da97c3e4212900e9ddf.jpg"
+  },
+  {
+    "id": "figma-162",
+    "path": "assets/figma/df28b705b30e3cdd75e83a95de2a5100deec842f.png",
+    "name": "df28b705b30e3cdd75e83a95de2a5100deec842f.png"
+  },
+  {
+    "id": "figma-163",
+    "path": "assets/figma/e124731f1ebbf36bcab9540bda676885b04b5ec2.png",
+    "name": "e124731f1ebbf36bcab9540bda676885b04b5ec2.png"
+  },
+  {
+    "id": "figma-164",
+    "path": "assets/figma/e2b2545785e3d7c6c8598e07f8356231001090a1.png",
+    "name": "e2b2545785e3d7c6c8598e07f8356231001090a1.png"
+  },
+  {
+    "id": "figma-165",
+    "path": "assets/figma/e717bbce57765fefb7185423a6ec7468f158d323.png",
+    "name": "e717bbce57765fefb7185423a6ec7468f158d323.png"
+  },
+  {
+    "id": "figma-166",
+    "path": "assets/figma/e7abac49f7d17b2f664b58b9c6f54e75e6796e34.png",
+    "name": "e7abac49f7d17b2f664b58b9c6f54e75e6796e34.png"
+  },
+  {
+    "id": "figma-167",
+    "path": "assets/figma/ea3e4fed2e954c83dbcead5424fca4fa1a4df58f.png",
+    "name": "ea3e4fed2e954c83dbcead5424fca4fa1a4df58f.png"
+  },
+  {
+    "id": "figma-168",
+    "path": "assets/figma/f1ddb336578aa136bd4a953f4bad4be2c292c12f.png",
+    "name": "f1ddb336578aa136bd4a953f4bad4be2c292c12f.png"
+  },
+  {
+    "id": "figma-169",
+    "path": "assets/figma/f43eb3166b8106c23b46f5cd3f76338596fb5c5a.png",
+    "name": "f43eb3166b8106c23b46f5cd3f76338596fb5c5a.png"
+  },
+  {
+    "id": "figma-170",
+    "path": "assets/figma/f514888cb5d009a9e66fce11bf79549eddd3eceb.png",
+    "name": "f514888cb5d009a9e66fce11bf79549eddd3eceb.png"
+  },
+  {
+    "id": "figma-171",
+    "path": "assets/figma/f5f4f479abcf2d281da7888d0b300daf2ba9559d.jpg",
+    "name": "f5f4f479abcf2d281da7888d0b300daf2ba9559d.jpg"
+  }
+]
