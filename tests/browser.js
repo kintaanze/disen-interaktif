@@ -61,9 +61,17 @@
         check(el,"Layer tidak dirender "+sceneId+" / "+layer.id);
         if(layer.text && !layer.paths?.length)
           check(el.querySelector("span")?.textContent===(doc.documentElement.lang==="en"?(layer.en??layer.text):layer.text),"Teks berubah "+sceneId+" / "+layer.id);
-        if(layer.text && layer.fontSize===28 && layer.text.trim()!=="SURAT PEMBERITAHUAN" &&
+        if(layer.text && layer.font==="Pixelify Sans" && layer.text.trim()!=="SURAT PEMBERITAHUAN" &&
            ["linear","interaction","ending","unlinked"].includes(scene.mode))
           check(getComputedStyle(el).fontFamily.includes("Pixelify Sans"),"Font dialog tidak konsisten "+sceneId+" / "+layer.id);
+        if(layer.type==="TEXT" && /^(MILA|RAFLY|NENENG|PUTRI|IBU)$/i.test(layer.text.trim()) &&
+           layer.color==="rgba(255,255,255,1.0000)" && ["linear","interaction","ending","unlinked"].includes(scene.mode)) {
+          const css=getComputedStyle(el);
+          check(css.fontFamily.includes("Pixelify Sans") && css.fontSize==="32px" && css.fontWeight==="400" && css.lineHeight==="32px",
+            "Font nama karakter tidak konsisten "+sceneId+" / "+layer.id+" ("+[css.fontFamily,css.fontSize,css.fontWeight,css.lineHeight].join(", ")+")");
+        }
+        if(layer.blendMode)
+          check(el.querySelector(".image-fill")?.style.mixBlendMode===layer.blendMode,"Blend layer salah "+sceneId+" / "+layer.id);
         if(layer.paths?.length)
           check(el.querySelectorAll("svg path").length===layer.paths.length,"Vektor hilang "+sceneId+" / "+layer.id);
       }

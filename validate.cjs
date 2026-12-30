@@ -39,11 +39,25 @@ while(queue.length) {
 }
 const expected=Object.values(data.scenes).filter(s=>s.mode!=="reference").length;
 assert.equal(seen.size,expected,"Frame terjangkau");
-assert(!seen.has("98:269"),"BAD ENDING tidak boleh terjangkau");
+assert(seen.has("98:269"),"BAD ENDING tidak terjangkau");
+assert.equal(data.scenes["98:269"].mode,"ending","BAD ENDING bukan scene ending");
+const speaker=/^(MILA|RAFLY|NENENG|PUTRI|IBU)$/i;
+for(const [id,scene] of Object.entries(data.scenes)) for(const layer of scene.layers) {
+  if(layer.type==="TEXT" && speaker.test((layer.text||"").trim()) && layer.color==="rgba(255,255,255,1.0000)") {
+    assert.equal(layer.font,"Pixelify Sans",id+" nama karakter font");
+    assert.equal(layer.fontSize,32,id+" nama karakter ukuran");
+    assert.equal(layer.style,"Regular",id+" nama karakter weight");
+    assert.equal(layer.lineHeight,32,id+" nama karakter line-height");
+  }
+}
+assert(data.scenes["65:449"].layers.some(l=>l.image==="assets/Karakter/Mila/Mila-berpikir.png"),"Karakter Mila frame 65:449 hilang");
+assert(data.scenes["65:449"].hotspots.some(h=>h.actions.some(a=>a.kind==="NAVIGATE"&&a.target==="65:455")),"Navigasi frame 65:449 hilang");
+const rainLayers=Object.values(data.scenes).flatMap(s=>s.layers).filter(l=>l.image==="assets/figma/925bd92c32ad57384c50db6a022fa2d22470a730.jpg");
+assert(rainLayers.length>0 && rainLayers.every(l=>l.blendMode==="screen"),"Layer hujan harus screen blend di atas background");
 const state=new VN.GameState(data);
 assert(state.enter("65:455"));const save=state.snapshot();
 assert(state.enter("80:2"));assert(state.restore(save));assert.equal(state.current,"65:455");
-assert(!state.restore({version:1,current:"98:269",history:["98:269"]}));
+assert(state.restore({version:1,current:"98:269",history:["98:269"]}));
 assert(!state.restore({version:1,current:"65:455",history:[]}));
 state.reset();assert.equal(state.current,data.start);assert.equal(state.auto,false);
 console.log(JSON.stringify({reachableFrames:seen.size,referenceFrames:Object.keys(data.scenes).length-seen.size,choiceButtons:choices,edges,uniqueImages:images.size,state:"passed"},null,2));

@@ -72,6 +72,7 @@ function renderLayers(container, scene) {
       if(n.shapeClip)clipPath(surface,n.shapeClip);
       el.append(surface);
       surface.style.backgroundImage = 'url("' + encodeURI(n.image).replace(/#/g,"%23") + '")';
+      if(n.blendMode)surface.style.mixBlendMode=n.blendMode;
       const t=n.crop || {}, a=t.m00 ?? 1, d=t.m11 ?? 1;
       if(a>0 && d>0 && Math.abs(t.m01||0)<0.001 && Math.abs(t.m10||0)<0.001) {
         surface.style.backgroundSize=(100/a)+"% "+(100/d)+"%";

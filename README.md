@@ -12,7 +12,7 @@ Data awal berasal dari ekspor Figma terdahulu. Teks dan navigasi bahasa Inggris 
 
 ## Batas sumber
 
-Frame 98:125 tidak memiliki navigasi lanjutan dalam data Figma yang dibaca. Rangkaian menuju BAD ENDING tidak terhubung dari lobby melalui aksi NAVIGATE yang ditemukan. Karena itu tidak dibuat sambungan cerita baru. BAD ENDING tetap tersimpan sebagai data referensi yang tidak dapat dimainkan. Tidak ada galeri ending dalam antarmuka. SECRET ENDING dan frame penutup bernama into good ending dapat dicapai melalui navigasi sumber.
+Frame 98:125 melanjutkan ke rangkaian frame 98:149–98:269 yang sudah tersedia di Figma dan berakhir pada BAD ENDING. Rantai ini dapat dimainkan dan Restart kembali ke lobby. Tidak ada dialog atau frame baru yang ditambahkan. SECRET ENDING dan ending lain tetap mengikuti navigasi sumber.
 
 Frame 134:581 memiliki teks ???? serta aksi klik dan drag dengan target berbeda. Pemutar mengikuti jenis interaksi yang tercatat. Konfirmasi perilaku final pada frame ini masih diperlukan. Tidak ada dialog pengganti yang dibuat.
 
