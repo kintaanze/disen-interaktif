@@ -1,7 +1,9 @@
 "use strict";
 (() => {
 const VN=window.VisualNovel;
-let vectorPaths={};
+let vectorPaths={},language="id";
+function setLanguage(value){language=value==="en"?"en":"id";}
+function textFor(n){return language==="en"?(n.en??n.text):n.text;}
 function setVectorPaths(paths){vectorPaths=paths || {};}
 function clipPath(el,path){
   if(path)el.style.clipPath='path("'+path+'")';
@@ -31,13 +33,16 @@ function place(el, n) {
 }
 function renderLayers(container, scene) {
   container.replaceChildren();
-  for (const n of scene.layers) {
+  for (const raw of scene.layers) {
+    const n=language==="en"&&raw.enLayout?{...raw,...raw.enLayout}:raw;
+    if(n.hidden)continue;
     const el = document.createElement("div");
     el.className = "layer";
     el.dataset.layerId = n.id;
     place(el,n);
     el.style.opacity = n.opacity;
     if(n.blur) el.style.filter = "blur("+n.blur+"px)";
+    if(n.brightness)el.style.filter="brightness("+n.brightness+")";
     if (n.radius) el.style.borderRadius = n.radius+"px";
     else if (n.type === "ELLIPSE") el.style.borderRadius = "50%";
     if(n.maskClips?.length)clipPath(el,n.maskClips[0]);
@@ -46,7 +51,7 @@ function renderLayers(container, scene) {
     } else if (n.text) {
       el.classList.add("text");
       const span = document.createElement("span");
-      span.textContent = n.text;
+      span.textContent = textFor(n);
       if(["MILA","RAFLI","NENENG","PUTRI"].includes(n.text)){
         span.style.whiteSpace="pre";
         span.style.overflowWrap="normal";
@@ -83,7 +88,7 @@ function renderLayers(container, scene) {
 }
 
 function describe(scene) {
-  return scene.layers.filter(n=>n.text).sort((a,b)=>a.y-b.y || a.x-b.x).map(n=>n.text);
+  return scene.layers.filter(n=>n.text&&!n.hidden).sort((a,b)=>a.y-b.y || a.x-b.x).map(textFor);
 }
 function makeButton(label,cls,action) {
   const b=document.createElement("button");
@@ -92,7 +97,7 @@ function makeButton(label,cls,action) {
   return b;
 }
 function sourceButton(h,action) {
-  const b=makeButton(h.label || "Buka","hotspot",action);
+  const b=makeButton((language==="en"?(h.enLabel||h.label):h.label) || "Buka","hotspot",action);
   place(b,h);
   if(h.event==="DRAG") b.classList.add("draggable");
   return b;
@@ -110,7 +115,7 @@ function render(scene,id,callbacks) {
   renderLayers(art,scene);host.replaceChildren();
   const controls=VN.controls(scene);
   if(scene.mode==="linear") {
-    host.append(makeButton("Lanjutkan dialog","advance-surface",()=>callbacks.advance()));
+    host.append(makeButton(language==="en"?"Continue dialogue":"Lanjutkan dialog","advance-surface",()=>callbacks.advance()));
   } else {
     for(const h of controls) {
       const b=sourceButton(h,()=>callbacks.activate(h));
@@ -139,7 +144,7 @@ function render(scene,id,callbacks) {
 function renderReader(scene,controls,callbacks) {
   const box=document.getElementById("reader");
   box.replaceChildren();box.onclick=null;
-  const labels=new Set(controls.map(h=>h.label));
+  const labels=new Set(controls.map(h=>language==="en"?h.enLabel:h.label));
   for(const t of describe(scene)) {
     if(labels.has(t))continue;
     const p=document.createElement("p");p.textContent=t;box.append(p);
@@ -150,7 +155,7 @@ function renderReader(scene,controls,callbacks) {
   } else {
     box.classList.remove("reader-advance");
     for(const h of scene.mode==="interaction"?[]:controls) {
-      const b=document.createElement("button");b.type="button";b.textContent=h.label || "Buka";
+      const b=document.createElement("button");b.type="button";b.textContent=(language==="en"?h.enLabel:h.label) || "Buka";
       b.onclick=e=>{e.stopPropagation();callbacks.activate(h);};box.append(b);
     }
   }
@@ -163,5 +168,15 @@ function overlay(scene) {
 function resize() {
   document.getElementById("canvas").style.transform="scale("+document.getElementById("viewport").clientWidth/1672+")";
 }
-VN.view={render,describe,overlay,resize,setVectorPaths};
+function languageOverlay(selector,choose){
+  const box=document.getElementById("overlayArt");
+  Object.assign(box.style,{width:selector.width+"px",height:selector.height+"px"});
+  renderLayers(box,selector);
+  for(const option of selector.options){
+    const b=sourceButton({...option,m:[1,0,0,1]},()=>choose(option.lang));
+    box.append(b);
+  }
+  document.getElementById("overlay").hidden=false;
+}
+VN.view={render,describe,overlay,languageOverlay,resize,setVectorPaths,setLanguage};
 })();

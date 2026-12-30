@@ -21,6 +21,8 @@
   </div>
   <section id="reader" class="reader" aria-label="Teks dan pilihan"></section>
   <nav id="tools" class="tools" aria-label="Kontrol permainan" hidden>
+    <button id="language" data-i18n="language">Bahasa</button>
+    <button id="settingsButton" data-i18n="settings">Kontrol</button>
     <button id="auto" aria-pressed="false">AUTO OFF</button>
     <button id="history">HISTORY</button>
     <button id="save">SAVE</button>
@@ -30,11 +32,11 @@
   </nav>
 </main>
 <dialog id="log">
-  <header><h2>Riwayat dialog</h2><button id="closeLog">Tutup</button></header>
+  <header><h2 data-i18n="historyTitle">Riwayat dialog</h2><button id="closeLog" data-i18n="close">Tutup</button></header>
   <div id="logItems"></div>
 </dialog>
 <dialog id="settings">
-  <header><h2>Kontrol permainan</h2><button id="closeSettings">Tutup</button></header>
+  <header><h2 data-i18n="settingsTitle">Kontrol permainan</h2><button id="closeSettings" data-i18n="close">Tutup</button></header>
   <div class="settings-actions">
     <button id="settingsAuto" aria-pressed="false">AUTO OFF</button><button data-command="history">HISTORY</button>
     <button data-command="save">SAVE</button><button data-command="load">LOAD</button>

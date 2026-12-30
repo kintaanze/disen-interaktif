@@ -8,7 +8,7 @@ Klik Start game, lalu klik area atau pilihan yang tersedia pada frame. Pada laya
 
 ## Sumber
 
-Data berasal dari DISEN INTERAKTIF.fig.zip sesuai persetujuan pengguna. Frame, teks, ukuran, posisi, gambar dan navigasi berasal dari canvas Figma yang didekode. ID frame dipertahankan dalam story.json. Font lokal disertakan bersama lisensi OFL. Aset awal tetap tersedia di assets, sedangkan gambar tambahan dari arsip Figma berada di assets/figma.
+Data awal berasal dari ekspor Figma terdahulu. Teks dan navigasi bahasa Inggris diperbarui dari DISEN INTERAKTIF.fig (ekspor 30 Desember 2026) atas persetujuan pengguna. Frame, teks, ukuran, posisi, gambar dan navigasi awal berasal dari canvas Figma yang didekode. Pilihan Bahasa dapat dibuka dari ikon lobby atau toolbar saat bermain. Preferensi tersimpan di browser tanpa mengubah progres. ID frame dipertahankan dalam story.json. Font lokal disertakan bersama lisensi OFL. Aset awal tetap tersedia di assets, sedangkan gambar tambahan dari arsip Figma berada di assets/figma.
 
 ## Batas sumber
 
@@ -20,6 +20,6 @@ Transisi menggunakan crossfade. Efek Smart Animate Figma dan detail rendering ve
 
 ## Validasi
 
-Dengan Node.js, jalankan node validate.cjs untuk memeriksa data dan navigasi. Untuk pengujian dalam browser, jalankan server lokal lalu buka tests/browser.html. Pengujian memakai antarmuka permainan di dalam iframe desktop dan mobile serta memeriksa semua transisi yang terjangkau dan pemuatan gambar. Gunakan alamat server pengujian terpisah agar slot simpan permainan pribadi tidak berubah.
+Dengan Node.js, jalankan node validate.cjs untuk memeriksa data dan navigasi. Untuk pengujian dalam browser, jalankan server lokal lalu buka tests/browser.html. Pengujian memakai antarmuka permainan di dalam iframe desktop, laptop dan mobile serta memeriksa semua transisi yang terjangkau dalam kedua bahasa dan pemuatan gambar. Gunakan alamat server pengujian terpisah agar slot simpan permainan pribadi tidak berubah.
 
-Frame 92:274 memakai area klik karakter sesuai interaksi yang diamati pada prototipe. Dialog linear lainnya dapat dilanjutkan melalui seluruh area permainan. Frame yang tidak terhubung tetap disimpan sebagai referensi dan tidak dapat dimuat melalui permainan.
+Frame 92:274 memakai area klik karakter, dilanjutkan ke 92:282, 92:288, dan 92:294. Frame terakhir menyediakan Restart menuju lobby 102:9. Nama Neneng yang ganda di luar ponsel disembunyikan pada frame chat terkait. Dialog linear lainnya dapat dilanjutkan melalui seluruh area permainan. Frame yang tidak terhubung tetap disimpan sebagai referensi dan tidak dapat dimuat melalui permainan.

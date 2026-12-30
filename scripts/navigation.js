@@ -7,7 +7,7 @@ function controls(scene) {
     const list=scene.hotspots.filter(h=>h.event==="ON_CLICK");
     const gear=scene.layers.find(n=>n.id==="110:9");
     const restart=scene.layers.find(n=>n.text==="Restart");
-    if(gear) list.push({...gear,label:"Kontrol permainan",actions:[{kind:"SETTINGS"}]});
+    if(gear) list.push({...gear,label:"Pilih Bahasa",enLabel:"Choose language",actions:[{kind:"LANGUAGE"}]});
     if(restart) list.push({...restart,x:185,y:658,w:353,h:169,label:"Restart",actions:[{kind:"RESTART"}]});
     return list;
   }
@@ -17,7 +17,12 @@ function controls(scene) {
   }
   if(scene.mode==="ending") {
     const h=scene.hotspots.find(h=>h.event==="ON_CLICK" && h.actions.some(a=>a.kind==="NAVIGATE"));
-    return h?[{...h,label:"Restart",actions:[{kind:"RESTART"}]}]:[];
+    if(!h)return [];
+    const label=scene.layers.find(n=>n.text==="Restart");
+    const button=label && scene.layers.find(n=>n.image==="assets/UI Asset/Button.png" &&
+      label.x>=n.x && label.y>=n.y && label.x<n.x+n.w && label.y<n.y+n.h);
+    return [{...h,...(button?{x:button.x,y:button.y,w:button.w,h:button.h,m:button.m}:{}),
+      label:"Restart",enLabel:"Restart",actions:[{kind:"RESTART"}]}];
   }
   return [];
 }

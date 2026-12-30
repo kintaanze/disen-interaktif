@@ -37,6 +37,7 @@
       return doc.elementFromPoint(r.left+r.width/2,r.top+r.height/2)===b;
     };
     check(id()===data.start,"Lobby gagal dimuat");
+    if(doc.documentElement.lang==="en"){click("language");Array.from(doc.querySelectorAll("#overlayArt button")).find(b=>b.getAttribute("aria-label")==="Bahasa Indonesia").click();}
     // Use reduced motion during graph traversal.
     const media=win.matchMedia.bind(win);
     win.matchMedia=q=>q.includes("prefers-reduced-motion")?{matches:true}:media(q);
@@ -47,20 +48,27 @@
     const previous=win.localStorage.getItem(slot);
     const visited=new Set(), transitions=[];
     function visit(sceneId) {
+      win.scrollTo(0,0);
       check(id()===sceneId,"Scene berbeda: "+sceneId+" / "+id());
       if(visited.has(sceneId))return;
       visited.add(sceneId);
       const scene=data.scenes[sceneId];
       const rendered=new Map(Array.from(doc.querySelectorAll("#art .layer"),el=>[el.dataset.layerId,el]));
       for(const layer of scene.layers) {
+        if(layer.hidden)continue;
         const el=rendered.get(layer.id);
         check(el,"Layer tidak dirender "+sceneId+" / "+layer.id);
         if(layer.text && !layer.paths?.length)
-          check(el.querySelector("span")?.textContent===layer.text,"Teks berubah "+sceneId+" / "+layer.id);
+          check(el.querySelector("span")?.textContent===(doc.documentElement.lang==="en"?(layer.en??layer.text):layer.text),"Teks berubah "+sceneId+" / "+layer.id);
         if(layer.paths?.length)
           check(el.querySelectorAll("svg path").length===layer.paths.length,"Vektor hilang "+sceneId+" / "+layer.id);
       }
-      if(scene.mode==="unlinked" || scene.mode==="ending") return;
+      if(scene.mode==="ending"){
+        const restart=buttons().find(b=>b.getAttribute("aria-label")==="Restart");
+        check(restart,"Restart ending tidak tersedia "+sceneId);
+        restart.click();check(id()===data.start,"Restart ending gagal "+sceneId);return;
+      }
+      if(scene.mode==="unlinked")return;
       if(["linear","interaction"].includes(scene.mode)) {
         const h=scene.hotspots.find(h=>h.event==="ON_CLICK" && h.actions.some(a=>a.kind==="NAVIGATE"));
         check(h && buttons().length===1,"Kelanjutan tidak tersedia "+sceneId);
@@ -85,7 +93,7 @@
         const checkpoint=win.localStorage.getItem(slot);
         for(const choiceId of scene.choiceIds) {
           const h=scene.hotspots.find(h=>h.id===choiceId && h.event==="ON_CLICK");
-          const b=buttons().find(b=>b.getAttribute("aria-label")===h.label);
+          const b=buttons().find(b=>b.getAttribute("aria-label")===(doc.documentElement.lang==="en"?h.enLabel:h.label));
           check(b,"Pilihan tidak tersedia "+choiceId);
           check(hit(b),"Area pilihan tertutup "+choiceId);
           b.click();transitions.push([sceneId,id()]);
@@ -95,7 +103,7 @@
           check(id()===sceneId,"Load checkpoint gagal "+sceneId);
           if(sceneId==="134:581" && choiceId===scene.choiceIds[0]) {
             const drag=scene.hotspots.find(h=>h.id===choiceId && h.event==="DRAG");
-            const d=buttons().find(b=>b.getAttribute("aria-label")===h.label);
+            const d=buttons().find(b=>b.getAttribute("aria-label")===(doc.documentElement.lang==="en"?h.enLabel:h.label));
             d.dispatchEvent(new win.PointerEvent("pointerdown",{clientX:10,clientY:10}));
             d.dispatchEvent(new win.PointerEvent("pointerup",{clientX:80,clientY:10}));
             check(id()===drag.actions[0].target,"Tujuan drag salah");
@@ -109,7 +117,21 @@
       visit(data.start);
       const expected=Object.values(data.scenes).filter(s=>!["reference","overlay"].includes(s.mode)).length;
       check(visited.size===expected,"Cakupan scene "+visited.size+" / "+expected);
-      report.scenes=visited.size;report.transitions=transitions.length;
+      report.scenes=visited.size;
+      click("restart");click("language");
+      const choose=label=>Array.from(doc.querySelectorAll("#overlayArt button")).find(b=>b.getAttribute("aria-label")===label);
+      check(choose("Bahasa Inggris"),"Pilihan bahasa tidak tersedia");
+      choose("Bahasa Inggris").click();
+      check(doc.documentElement.lang==="en","Bahasa Inggris gagal");
+      visited.clear();visit(data.start);
+      check(visited.size===expected,"Cakupan bahasa Inggris");
+      report.englishScenes=visited.size;report.transitions=transitions.length;
+      click("restart");buttons().find(b=>b.getAttribute("aria-label")==="Start game").click();
+      const before=id();click("save");click("language");choose("Bahasa Indonesia").click();
+      check(id()===before && doc.documentElement.lang==="id","Peralihan mengubah progres");
+      check(win.localStorage.getItem("disen-interaktif-language")==="id","Preferensi tidak tersimpan");
+      click("load");check(id()===before && doc.documentElement.lang==="id","Load lintas bahasa gagal");
+      click("restart");
       click("restart");check(id()===data.start,"Restart gagal");
       buttons().find(b=>b.getAttribute("aria-label")==="How To Play").click();
       check(!doc.getElementById("overlay").hidden,"Petunjuk gagal dibuka");click("closeOverlay");
@@ -127,7 +149,17 @@
       const mobileFirst=id();doc.getElementById("reader").click();
       check(id()!==mobileFirst,"Klik pembaca mobile gagal");
       report.controls="AUTO, HISTORY, SAVE, LOAD, RESTART, petunjuk lulus";
-      report.mobile="390 × 844 lulus";report.desktop="1200 × 800 lulus";
+      click("restart");visited.clear();visit(data.start);
+      check(visited.size===expected,"Cakupan mobile Indonesia");
+      click("restart");click("language");choose("Bahasa Inggris").click();
+      visited.clear();visit(data.start);check(visited.size===expected,"Cakupan mobile Inggris");
+      click("restart");frame.width="1366";frame.height="768";await sleep(250);
+      visited.clear();visit(data.start);check(visited.size===expected,"Cakupan laptop Inggris");
+      click("restart");click("language");choose("Bahasa Indonesia").click();
+      visited.clear();visit(data.start);check(visited.size===expected,"Cakupan laptop Indonesia");
+      report.mobile="390 × 844, kedua bahasa lulus";
+      report.laptop="1366 × 768, kedua bahasa lulus";
+      report.desktop="1200 × 800, kedua bahasa lulus";
       const images=[...new Set(Object.values(data.scenes).filter(s=>s.mode!=="reference").flatMap(s=>s.layers.map(l=>l.image).filter(Boolean)))];
       let cursor=0;
       await Promise.all(Array.from({length:12},async()=>{
