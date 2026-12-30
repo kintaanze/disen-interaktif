@@ -6,9 +6,9 @@ function controls(scene) {
   if(scene.mode==="lobby") {
     const list=scene.hotspots.filter(h=>h.event==="ON_CLICK");
     const gear=scene.layers.find(n=>n.id==="110:9");
-    const restart=scene.layers.find(n=>n.text==="Restart");
+    const restart=scene.layers.find(n=>n.id==="-1:8");
     if(gear) list.push({...gear,label:"Pilih Bahasa",enLabel:"Choose language",actions:[{kind:"LANGUAGE"}]});
-    if(restart) list.push({...restart,x:185,y:658,w:353,h:169,label:"Restart",actions:[{kind:"RESTART"}]});
+    if(restart) list.push({...restart,x:185,y:658,w:353,h:169,label:restart.text,enLabel:restart.en || "Restart",actions:[{kind:"RESTART"}]});
     return list;
   }
   if(scene.mode==="interaction") {
@@ -22,7 +22,7 @@ function controls(scene) {
     const button=label && scene.layers.find(n=>n.image==="assets/UI Asset/Button.png" &&
       label.x>=n.x && label.y>=n.y && label.x<n.x+n.w && label.y<n.y+n.h);
     return [{...h,...(button?{x:button.x,y:button.y,w:button.w,h:button.h,m:button.m}:{}),
-      label:"Restart",enLabel:"Restart",actions:[{kind:"RESTART"}]}];
+      label:"Mulai ulang",enLabel:"Restart",actions:[{kind:"RESTART"}]}];
   }
   return [];
 }

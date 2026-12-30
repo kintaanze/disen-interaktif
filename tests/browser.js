@@ -25,6 +25,7 @@
   const report={};
   const check=(ok,label)=>{if(!ok)throw Error(label);};
   const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+  const localized=(lang,id,en)=>lang==="en"?en:id;
   try {
     const data=await (await fetch("../story.json")).json();
     for(let i=0;i<200 && !frame.contentDocument?.querySelector("[data-scene-id]");i++) await sleep(50);
@@ -60,11 +61,14 @@
         check(el,"Layer tidak dirender "+sceneId+" / "+layer.id);
         if(layer.text && !layer.paths?.length)
           check(el.querySelector("span")?.textContent===(doc.documentElement.lang==="en"?(layer.en??layer.text):layer.text),"Teks berubah "+sceneId+" / "+layer.id);
+        if(layer.text && layer.fontSize===28 && layer.text.trim()!=="SURAT PEMBERITAHUAN" &&
+           ["linear","interaction","ending","unlinked"].includes(scene.mode))
+          check(getComputedStyle(el).fontFamily.includes("Pixelify Sans"),"Font dialog tidak konsisten "+sceneId+" / "+layer.id);
         if(layer.paths?.length)
           check(el.querySelectorAll("svg path").length===layer.paths.length,"Vektor hilang "+sceneId+" / "+layer.id);
       }
       if(scene.mode==="ending"){
-        const restart=buttons().find(b=>b.getAttribute("aria-label")==="Restart");
+        const restart=buttons().find(b=>b.getAttribute("aria-label")===localized(doc.documentElement.lang,"Mulai ulang","Restart"));
         check(restart,"Restart ending tidak tersedia "+sceneId);
         restart.click();check(id()===data.start,"Restart ending gagal "+sceneId);return;
       }
@@ -84,7 +88,7 @@
         visit(id());return;
       }
       if(scene.mode==="lobby") {
-        const b=buttons().find(b=>b.getAttribute("aria-label")==="Start game");
+        const b=buttons().find(b=>b.getAttribute("aria-label")===(doc.documentElement.lang==="en"?"Start game":"Mulai"));
         check(b,"Start tidak tersedia");b.click();visit(id());return;
       }
       if(scene.mode==="choice") {
@@ -133,9 +137,9 @@
       click("load");check(id()===before && doc.documentElement.lang==="id","Load lintas bahasa gagal");
       click("restart");
       click("restart");check(id()===data.start,"Restart gagal");
-      buttons().find(b=>b.getAttribute("aria-label")==="How To Play").click();
+      buttons().find(b=>b.getAttribute("aria-label")==="Cara Bermain").click();
       check(!doc.getElementById("overlay").hidden,"Petunjuk gagal dibuka");click("closeOverlay");
-      buttons().find(b=>b.getAttribute("aria-label")==="Start game").click();
+      buttons().find(b=>b.getAttribute("aria-label")==="Mulai").click();
       const first=id();click("save");buttons()[0].click();
       check(id()!==first,"Klik lanjut gagal");click("load");check(id()===first,"Load gagal");
       click("history");check(doc.getElementById("log").open,"History gagal");
@@ -145,7 +149,7 @@
       frame.width="390";frame.height="844";await sleep(250);
       check(win.matchMedia("(max-width:700px)").matches,"Media query mobile gagal");
       check(win.getComputedStyle(doc.getElementById("reader")).display!=="none","Pembaca mobile tersembunyi");
-      buttons().find(b=>b.getAttribute("aria-label")==="Start game").click();
+      buttons().find(b=>b.getAttribute("aria-label")==="Mulai").click();
       const mobileFirst=id();doc.getElementById("reader").click();
       check(id()!==mobileFirst,"Klik pembaca mobile gagal");
       report.controls="AUTO, HISTORY, SAVE, LOAD, RESTART, petunjuk lulus";
@@ -170,6 +174,8 @@
         }
       }));
       report.images=images.length;
+      await doc.fonts.ready;
+      check(doc.fonts.check('28px "Pixelify Sans"',"Mila"),"Font dialog Pixelify Sans gagal dimuat");
       check(errors.length===0,"Kesalahan browser: "+errors.join("; "));
       report.javascriptErrors=errors.length;
     } finally {
