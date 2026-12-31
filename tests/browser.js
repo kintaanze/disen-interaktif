@@ -71,7 +71,7 @@
             "Font nama karakter tidak konsisten "+sceneId+" / "+layer.id+" ("+[css.fontFamily,css.fontSize,css.fontWeight,css.lineHeight].join(", ")+")");
         }
         if(layer.blendMode)
-          check(el.querySelector(".image-fill")?.style.mixBlendMode===layer.blendMode,"Blend layer salah "+sceneId+" / "+layer.id);
+          check(el.style.mixBlendMode===layer.blendMode,"Blend layer salah "+sceneId+" / "+layer.id);
         if(layer.paths?.length)
           check(el.querySelectorAll("svg path").length===layer.paths.length,"Vektor hilang "+sceneId+" / "+layer.id);
       }
